@@ -11,3 +11,4 @@ requirements.txt
 README_DEPLOY.md
 Claude outputs
 *.rules
+worker.js
