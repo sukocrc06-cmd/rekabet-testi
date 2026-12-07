@@ -64,7 +64,7 @@ Once your backend is running 24/7 in the cloud, open **`config.js`** (new this s
 window.OPTIPULSE_CONFIG = {
     BACKEND_HTTP: 'https://optipulselab-backend.onrender.com',   // your Render/Railway URL, no trailing slash
     BACKEND_WS: 'wss://optipulselab-backend.onrender.com'        // same host, wss:// not ws:// (see note below)
-};
+};   e
 ```
 
 That's it — `app.js`, `dataController.js`, `tradingChart.js`, `tradingEngine.js`, and `multiChartGrid.js` all read `window.OPTIPULSE_CONFIG` at call time, so there is nothing else to edit.
