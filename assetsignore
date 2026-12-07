@@ -1,0 +1,13 @@
+.git
+.gitattributes
+.gitignore
+node_modules
+wrangler.jsonc
+.assetsignore
+vercel.json
+*.py
+__pycache__
+requirements.txt
+README_DEPLOY.md
+Claude outputs
+*.rules
